@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <metadata>BPaaS site identity f6a63bd429d82add</metadata>
-  <rect width="64" height="64" rx="13" fill="hsl(142 50% 41%)"/>
-  <path d="M34 0h30v64H20Z" fill="hsl(249 85% 72%)" opacity="0.82"/>
-  <g transform="rotate(184 32 32)" opacity="0.42"><path d="M13 45c7-23 31-23 38 0" fill="none" stroke="#101418" stroke-width="8" stroke-linecap="round"/></g>
-  <text x="32" y="39" text-anchor="middle" fill="#101418" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="0">DN</text>
+  <title>등촌 유흥 후기</title>
+  <rect width="64" height="64" rx="15" fill="hsl(142 50% 21%)"/>
+  <path d="M64 0v26L38 0Z" fill="hsl(256 68% 64%)" opacity="0.16"/>
+  <g transform="rotate(0 32 32)"><path d="M32 14 52 48H12Z" fill="none" stroke="hsl(142 24% 96%)" stroke-width="7" stroke-linejoin="round"/><path d="M32 30 41 46H23Z" fill="hsl(256 68% 64%)"/></g>
 </svg>
